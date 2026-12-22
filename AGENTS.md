@@ -11,7 +11,7 @@ Static Next.js site
 | **Stack** | Next.js 16 static export · Tailwind 4 · no database, no env vars |
 | **Package manager** | npm (use only this one) |
 | **Repo** | [tjholland69/ringarogy-group](https://github.com/tjholland69/ringarogy-group) |
-| **Product notes** | _(none yet: `tt obsidian new Project 'ringarogy-group'`)_ |
+| **Product notes** | Obsidian: `Projects/ringarogy-group/ringarogy-group.md` |
 
 ## Commands
 
