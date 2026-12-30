@@ -24,6 +24,7 @@ default `~/Documents/Obsidian Vault`.
 | `domain` | Required: the link, e.g. `ndaz.app` |
 | `site_name` | Display name (falls back to `project`) |
 | `site_order` | Sort position; unordered ones go last, alphabetically |
+| `site_status` | Public line under the name, up to 80 characters (editable in Amazing Tim) |
 | `site: false` | Keeps the project off the site |
 
 ## Workflow
@@ -46,7 +47,7 @@ with them rather than carrying them onto the sync branch.
 npm run sync -- --dry
 ```
 
-Output lines: `+` added, `-` removed, `~` renamed, `Order changed.`, or
+Output lines: `+` added, `-` removed, `~` renamed or status changed, `Order changed.`, or
 `Already in sync: N projects.`
 
 - **Already in sync:** tell the user and stop. Nothing to ship.
@@ -55,6 +56,8 @@ Output lines: `+` added, `-` removed, `~` renamed, `Order changed.`, or
   may have meant it to show up.
 - **`No Projects folder`:** the vault isn't where expected. Ask for the
   path and rerun with `OBSIDIAN_VAULT="<path>" npm run sync -- --dry`.
+
+A `status:` line is public wording, so show it to the user exactly as written.
 
 A `-` line removes a project from the live site, so call removals out plainly.
 They are often a typo in the note's frontmatter rather than an intent to hide it.

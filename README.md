@@ -68,6 +68,7 @@ A note under `Projects/` is listed when its frontmatter has `type: project` and 
 |:--|:--|
 | `site_name` | Display name on the site (default: `project`) |
 | `site_order` | Sort position (default: alphabetical, after ordered ones) |
+| `site_status` | Public line under the name, up to 80 characters (default: none) |
 | `site: false` | Keeps the project off the site |
 
 The vault defaults to `~/Documents/Obsidian Vault`. Set `OBSIDIAN_VAULT` to use another path.
