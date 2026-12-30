@@ -20,7 +20,7 @@ A one-page marketing site. `next build` renders it to static files in `out/`. A 
 
 ## Data Model
 
-No database. The only data is `app/projects.json`: an ordered list of `{ name, href }`. Its source is the frontmatter of `type: project` notes under `Projects/` in the Obsidian vault (`domain`, `site_name`, `site_order`, `site`).
+No database. The only data is `app/projects.json`: an ordered list of `{ name, href, status? }`. Its source is the frontmatter of `type: project` notes under `Projects/` in the Obsidian vault (`domain`, `site_name`, `site_order`, `site_status`, `site`).
 
 ## External Services
 

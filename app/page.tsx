@@ -1,6 +1,7 @@
 // Generated from the Obsidian vault by `npm run sync`.
-import projects from "./projects.json";
+import projectList from "./projects.json";
 
+const projects: { name: string; href: string; status?: string }[] = projectList;
 const projectCount = String(projects.length).padStart(2, "0");
 
 export default function Home() {
@@ -32,7 +33,10 @@ export default function Home() {
             {projects.map((project) => (
               <li key={project.href}>
                 <a href={project.href} target="_blank" rel="noreferrer">
-                  <span>{project.name}</span>
+                  <span>
+                    {project.name}
+                    {project.status && <span className="projectStatus">{project.status}</span>}
+                  </span>
                   <span className="arrow" aria-hidden="true">↗</span>
                   <span className="srOnly"> (opens in a new tab)</span>
                 </a>
